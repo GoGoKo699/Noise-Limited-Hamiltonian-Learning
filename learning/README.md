@@ -13,7 +13,7 @@ Here $`h`$ is a canonical Hamiltonian coefficient and $`\Delta`$ is an ordered s
 
 ## The selected anchor
 
-The single educational anchor is **Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction*, Springer, 2012**. Online references use the [public author preprint, arXiv:1104.5242v2, 9 February 2012](https://arxiv.org/html/1104.5242v2).
+The single educational anchor, shared with [Two-Snapshot Hamiltonian Learning](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning), is **Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction*, Springer, 2012**. Online references use the [public author preprint, arXiv:1104.5242v2, 9 February 2012](https://arxiv.org/pdf/1104.5242).
 
 The [Rivas–Huelga bridge](rivas_huelga_bridge.md) connects its treatment of dynamical maps and Markov generators to the particular learning problem here. It translates the operator-basis normalization, works through a positive two-qubit noise block, and explains what unknown preparation and readout add to the problem. All section numbers in this learning route refer explicitly to the **preprint**; the bridge gives the correspondence with the published book.
 
@@ -38,6 +38,8 @@ The 12/18 allocation follows the structure of the problem. The background must b
 | Follow the achievable estimator | [M13–M24](milestones.md#m13-signed-pauli-randomization) | [Reciprocal estimator](../science/estimator.md), [local reconstruction](../science/local_reconstruction.md), [resources](../science/resources.md) |
 | Understand the irreducible ambiguity | [M25–M28](milestones.md#m25-a-physical-two-qubit-ambiguity-family) | [Physical lower bound](../science/lower_bound.md) |
 | Assess the whole claim and its evidence | [M29–M30](milestones.md#m29-evidence-and-attribution) | [Interpretation](../science/interpretation.md), [related work](../references/RELATED_WORK.md), [reproducible checks](../verification/README.md) |
+
+The [fixed-patch comparison](../science/two_snapshot_connection.md) connects the reciprocal cancellation in M14 to the spectator shift in M20 and clarifies the measurement assumptions in M30.
 
 The [science entrypoint](../science/README.md) provides the direct proof route. Readers who already know Lindblad dynamics can enter through the bridge's notation translation and the model, then follow the relevant narrative milestones.
 
