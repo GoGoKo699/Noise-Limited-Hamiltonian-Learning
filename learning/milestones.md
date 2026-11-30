@@ -174,9 +174,9 @@ FST refers to [Flammia, Sinha, and Tong, arXiv:2609.35265v1][fst]. MCGS refers t
 
 **Dependencies and story role.** Uses M08, M10, and M13. It turns the randomized primitive into a calibration-independent response statistic.
 
-**Conceptual connection.** Multiplicative nuisance gains cancel across reciprocal experiments. The remaining issue is the difference between that invariant response statistic and the canonical Hamiltonian.
+**Conceptual connection.** Multiplicative nuisance gains cancel across reciprocal experiments. When a later fixed snapshot differs from the earlier one by a sufficiently short patch-confined evolution, their classical quotient and logarithm give a generator in a readout similarity. The same reciprocal product cancels that similarity's diagonal gain ratios. The remaining issue is the difference between the invariant statistic and the canonical Hamiltonian.
 
-**Sources.** [estimator §§1–3, Eqs. (4)–(8)](../science/estimator.md#1-a-measured-signal-with-one-preparation-and-one-readout-factor); [FST Theorem 31 proof, Eq. (117)][fst]; [bridge §5](rivas_huelga_bridge.md#5-reciprocal-measurements-and-the-error-law).
+**Sources.** [estimator §§1–3, Eqs. (4)–(8)](../science/estimator.md#1-a-measured-signal-with-one-preparation-and-one-readout-factor); [FST Theorem 31 proof, Eq. (117)][fst]; [bridge §5](rivas_huelga_bridge.md#5-reciprocal-measurements-and-the-error-law); [the fixed-snapshot use of the reciprocal statistic](../science/two_snapshot_connection.md#when-the-late-dynamics-stay-on-the-patch).
 
 ### M15. Exact recovery at the specified boundary
 
@@ -246,9 +246,9 @@ FST refers to [Flammia, Sinha, and Tong, arXiv:2609.35265v1][fst]. MCGS refers t
 
 **Dependencies and story role.** Uses M02, M05–M06, and M19. It identifies the remaining obstruction to using only local measured regions.
 
-**Conceptual connection.** The restricted derivative has a well-defined canonical coefficient even though finite reduced dynamics need not equal $`e^{t\mathcal L_W}`$. Exterior dissipative labels can become identity labels locally and shift that coefficient.
+**Conceptual connection.** The restricted derivative has a well-defined canonical coefficient even though finite reduced dynamics need not equal $`e^{t\mathcal L_W}`$. Exterior dissipative labels can become identity labels locally and shift that coefficient. With only patch outcomes, an imaginary cross coefficient on a boundary edge can reproduce the complete patch records of a different global Hamiltonian at both timings.
 
-**Sources.** [local reconstruction §2, Eqs. (4)–(7)](../science/local_reconstruction.md#2-what-a-local-region-actually-reveals); [RH §4.1 for reduced dynamics][rh].
+**Sources.** [local reconstruction §2, Eqs. (4)–(7)](../science/local_reconstruction.md#2-what-a-local-region-actually-reveals); [RH §4.1 for reduced dynamics][rh]; [three-qubit fixed-patch example](../science/two_snapshot_connection.md#when-the-late-dynamics-cross-the-patch-boundary).
 
 ### M21. Spectator cancellation within allowed patches
 
@@ -366,10 +366,10 @@ FST refers to [Flammia, Sinha, and Tong, arXiv:2609.35265v1][fst]. MCGS refers t
 
 **Dependencies and story role.** Integrates M12 and M24–M29, supported by the component arguments in M13–M23. It closes the narrative with the full scientific claim and its limits.
 
-**Conceptual connection.** Complete positivity both constrains the nuisance dynamics enough to permit learning and permits a physical calibration ambiguity of precisely the same order. Statistics determines how closely the protocol approaches that ambiguity scale.
+**Conceptual connection.** Complete positivity constrains the nuisance dynamics enough to permit learning and allows a physical calibration ambiguity of the same order. Statistics determines how closely the protocol approaches that ambiguity scale. Compare full-register access with the sister study's fixed-patch access and identify which extra observed supports make global canonical reconstruction possible.
 
-**Sources.** [model, Theorem 1 and §5](../science/model.md); [interpretation](../science/interpretation.md); [related work, boundaries of the claim](../references/RELATED_WORK.md#boundaries-of-the-claim); [bridge §7](rivas_huelga_bridge.md#7-route-into-the-proofs).
+**Sources.** [model, Theorem 1 and §5](../science/model.md); [interpretation](../science/interpretation.md); [related work, boundaries of the claim](../references/RELATED_WORK.md#boundaries-of-the-claim); [bridge §7](rivas_huelga_bridge.md#7-route-into-the-proofs); [fixed-patch calibration and its limit](../science/two_snapshot_connection.md).
 
-[rh]: https://arxiv.org/html/1104.5242v2
+[rh]: https://arxiv.org/pdf/1104.5242
 [fst]: https://arxiv.org/html/2609.35265v1
 [mcgs]: https://arxiv.org/abs/2607.02481v1

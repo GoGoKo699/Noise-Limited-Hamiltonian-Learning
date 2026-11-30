@@ -6,7 +6,7 @@ Rivas and Huelga provide the open-system foundations. This bridge supplies the s
 
 ## 1. One anchor, two numbering systems
 
-The selected educational anchor is **Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction*, SpringerBriefs in Physics, first edition, ©2012**, DOI [10.1007/978-3-642-23354-8](https://link.springer.com/book/10.1007/978-3-642-23354-8). The authors' [book preprint, arXiv:1104.5242v2](https://arxiv.org/abs/1104.5242v2), revised 9 February 2012, is available as [HTML](https://arxiv.org/html/1104.5242v2) and [PDF](https://arxiv.org/pdf/1104.5242v2).
+The selected educational anchor is **Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction*, SpringerBriefs in Physics, first edition, ©2012**, DOI [10.1007/978-3-642-23354-8](https://link.springer.com/book/10.1007/978-3-642-23354-8). The authors' [book preprint, arXiv:1104.5242v2](https://arxiv.org/pdf/1104.5242) was revised 9 February 2012.
 
 The preprint includes an introductory Section 1, so its main section numbers are one higher than the corresponding published book chapters. Source pointers below explicitly use **preprint** numbering.
 
@@ -292,9 +292,12 @@ The complete reasoning has several distinct dependencies. The following route co
 | How are signed signals formed, and why are finite-data errors additive even at zero coupling? | [Estimator, Sections 1–4](../science/estimator.md) |
 | Why does canonical averaging remove dissipative shifts, and why do small regions suffice? | [Local reconstruction](../science/local_reconstruction.md) |
 | How are derivatives sampled without a reduced-semigroup assumption? | [Resources, Sections 1–3](../science/resources.md) |
+| How do composition and reduced dynamics affect a two-snapshot experiment? | [Fixed-patch calibration and its limit](../science/two_snapshot_connection.md) |
 | How can two different physical Hamiltonians agree under every permitted control sequence? | [Lower bound, Sections 1–6](../science/lower_bound.md) |
 | What do finite numerical checks establish? | [Verification and its stated limits](../verification/README.md) |
 
 The foundational channel and generator results belong to Rivas–Huelga's account and the original work it cites. The learning framework also inherits the commuting-gauge obstruction, exact-boundary condition, signed experiments, and derivative-estimation machinery from Flammia–Sinha–Tong; the explicit dissipative sector has antecedents in Malekakhlagh and collaborators. Those research dependencies remain credited in [Related work](../references/RELATED_WORK.md).
+
+The sister result uses preprint §§2.1–2.2 and 4.4–4.5 to distinguish composition of physical evolution from inversion of a matrix of measured numbers. When the late interval acts only on the measured patch, its map factors out of the second record, so the quotient cancels the shared prefix. Projecting the dissipator of §5.2 onto a patch explains the limit of that argument: discarding a neighbor can preserve a local coherent response while hiding which global term produces it.
 
 The additional result developed here is the quantitative calibration law, its local estimator, and a physical near-boundary family matching that law. The book explains why the generators are physical; the research proofs establish what can be learned from the stated experiments.

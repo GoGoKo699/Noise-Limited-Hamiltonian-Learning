@@ -2,6 +2,8 @@
 
 Unknown state preparation and readout can make different quantum interactions experimentally indistinguishable. This project gives a local learning procedure and a matching worst-case limit near a dissipative boundary, where positivity restricts that ambiguity.
 
+**Sister project:** [Two-Snapshot Hamiltonian Learning](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning) uses a shared prefix to learn from two fixed forward settings. Our [joint fixed-patch result](science/two_snapshot_connection.md) shows when those settings can also handle uncalibrated endpoints. A well-conditioned, mixing prefix can help estimate readout gains when the late dynamics stay inside the observed patch. A dissipator crossing the patch boundary can hide a change in the Hamiltonian even with ideal endpoints.
+
 For a canonical Hamiltonian coefficient $`h_C`$, define the ordered noise scale
 
 ```math
@@ -42,6 +44,7 @@ Start with the [model and exact theorem](science/model.md), then follow the [sci
 | Why block averaging and small-region correction recover the global coefficient | [Local reconstruction](science/local_reconstruction.md) |
 | How many repetitions, gates, measured bits, and evolution time are used | [Resources](science/resources.md) |
 | Why all allowed experiments can agree on different physical Hamiltonians | [Matching lower family](science/lower_bound.md) |
+| What two fixed snapshots reveal when a neighbor is unobserved | [Fixed-patch calibration and its limit](science/two_snapshot_connection.md) |
 | What the boundary and two regimes mean for calibration | [Interpretation and examples](science/interpretation.md) |
 | Established ingredients and the surviving contribution | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 | Exact calculations and finite-count experiments | [Verification](verification/README.md) |

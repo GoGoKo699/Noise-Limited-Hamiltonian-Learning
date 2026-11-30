@@ -14,6 +14,7 @@ This repository develops a constructive local Hamiltonian-learning guarantee und
 - Study: learning/rivas_huelga_bridge.md, then the 30 understanding targets in learning/milestones.md and their linked scientific sources.
 - Theorem and constructive proof: science/model.md, science/estimator.md, science/local_reconstruction.md, science/resources.md.
 - Information-theoretic limit: science/model.md and science/lower_bound.md.
+- Sister result under two fixed timings and fixed-patch observation: science/two_snapshot_connection.md, with the joint proof and verifier in Two-Snapshot-Hamiltonian-Learning.
 - Reproduction: verification/README.md, verification/run_all.py, and verification/expected/results.json. The optional figure generator is verification/plot_results.py.
 
 ## Educational anchor
@@ -30,6 +31,7 @@ This repository develops a constructive local Hamiltonian-learning guarantee und
 - Why does the square root retain additive statistical error at zero? science/estimator.md, Section 4.
 - Why is a single transfer block insufficient? science/local_reconstruction.md, Sections 1–2.
 - How are exterior spectator shifts removed with original-locality probes? science/local_reconstruction.md, Sections 3–5.
+- When can the reciprocal method use two fixed timings, and why can a single observed patch fail to reveal the global coefficient? science/two_snapshot_connection.md.
 - Where do the shot, time, gate and classical costs come from? science/resources.md.
 - What proves the limit for every permitted controlled experiment? science/lower_bound.md, Sections 3–6.
 - What is the physical meaning of the weak/strong crossover? science/interpretation.md.
