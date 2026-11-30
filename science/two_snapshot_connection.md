@@ -1,6 +1,6 @@
 # What two fixed snapshots reveal
 
-The [sister proof and finite checks](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/3132afc63971704b004031ee1e3529a2700dba49/science/fixed_patch.md) concern a smaller measurement interface than [the model here](model.md). Both settings run the same unknown prefix. The later setting continues for one calibrated gap $`g`$, and the data retain Pauli parities on a fixed observed patch $`R`$. The result depends on whether the late evolution acts entirely within $`R`$.
+The [sister proof and finite checks](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/6d19aa67820f7c3ac7dd5e80846117ddaa6e5e08/science/fixed_patch.md) concern a smaller measurement interface than [the model here](model.md). Both settings run the same unknown prefix. The later setting continues for one calibrated gap $`g`$, and the data retain Pauli parities on a fixed observed patch $`R`$. The result depends on whether the late evolution acts entirely within $`R`$.
 
 ## When the late dynamics stay on the patch
 
